@@ -1,1 +1,15 @@
-Welcome to the PyShiftAE wiki!
+# Welcome to the PyShiftAE wiki!
+
+## Table of Contents
+
+- [[Table Of Contents]](#table-of-contents)
+  - [[API Reference]](https://github.com/Trentonom0r3/PyShiftAE/wiki/API-Reference)
+    - [[App Class]](https://github.com/Trentonom0r3/PyShiftAE/wiki/API-Reference#class-app)
+    - [[Project Class]](https://github.com/Trentonom0r3/PyShiftAE/wiki/API-Reference#class-project)
+    - [[Item Class]](https://github.com/Trentonom0r3/PyShiftAE/wiki/API-Reference#class-item)
+    - [[CompItem Class]](https://github.com/Trentonom0r3/PyShiftAE/wiki/API-Reference#class-compitem-inherits-from-item)
+    - [[FootageItem Class]](https://github.com/Trentonom0r3/PyShiftAE/wiki/API-Reference#class-footageitem-inherits-from-item)
+    = [[FolderItem Class]](https://github.com/Trentonom0r3/PyShiftAE/wiki/API-Reference#class-folderitem-inherits-from-item)
+
+  - [[CSXS Events]](https://github.com/Trentonom0r3/PyShiftAE/wiki/CSXS-Utils)
+  - [[Demos]](https://github.com/Trentonom0r3/PyShiftAE/wiki/Demos)
