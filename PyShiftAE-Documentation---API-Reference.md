@@ -9,7 +9,7 @@
 - **Methods:**
   - `beginUndoGroup(undo_name: str = "Default Undo Group Name")`: Begins a new undo group with the specified name.
   - `endUndoGroup()`: Ends the current undo group.
-  - `executeCommand(commandId: str)`: Executes a command with the specified command ID.
+  - `executeCommand(commandId: int)`: Executes a command with the specified command ID.
 
 ### Class: `Project`
 - **Attributes:**
