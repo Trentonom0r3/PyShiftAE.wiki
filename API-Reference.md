@@ -1,5 +1,5 @@
 # PyShiftAE Documentation
-
+Unlike a LOT of ExtendScript, EVERYTHING will be documented here.
 ## Module: PyShiftCore
 
 ### Class: `App`
