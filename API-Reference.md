@@ -19,7 +19,7 @@ Unlike a LOT of ExtendScript, EVERYTHING will be documented here.
 
 ### Class: `Item`
 - **Attributes:**
-  - `name` (read-only): The name of the item.
+  - `name` (read-write): The name of the item.
   - `duration` (read-only): The duration of the item.
   - `time` (read-only): The current time of the item.
 
