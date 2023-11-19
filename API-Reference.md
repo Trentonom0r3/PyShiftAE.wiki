@@ -9,6 +9,7 @@ Unlike a LOT of ExtendScript, EVERYTHING will be documented here.
   - `beginUndoGroup(undo_name: str = "Default Undo Group Name")`: Begins a new undo group with the specified name.
   - `endUndoGroup()`: Ends the current undo group.
   - `executeCommand(commandId: int)`: Executes a command with the specified command ID.
+  - `reportInfo(info: str)`: Displays an alert box displaying the given string.
 
 ### Class: `Project`
 - **Attributes:**
