@@ -10,6 +10,7 @@
     - [[CompItem Class]](https://github.com/Trentonom0r3/PyShiftAE/wiki/API-Reference#class-compitem-inherits-from-item)
     - [[FootageItem Class]](https://github.com/Trentonom0r3/PyShiftAE/wiki/API-Reference#class-footageitem-inherits-from-item)
     - [[FolderItem Class]](https://github.com/Trentonom0r3/PyShiftAE/wiki/API-Reference#class-folderitem-inherits-from-item)
+    - [[Layer Class]](https://github.com/Trentonom0r3/PyShiftAE/wiki/API-Reference#class-layer)
 
   - [[CSXS Events]](https://github.com/Trentonom0r3/PyShiftAE/wiki/CSXS-Utils)
   - [[Demos]](https://github.com/Trentonom0r3/PyShiftAE/wiki/Demos)
