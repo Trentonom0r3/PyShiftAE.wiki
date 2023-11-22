@@ -16,13 +16,14 @@ The `App` class represents the main application interface, providing access to p
   - `reportInfo(info: str)`: Displays an information dialog with a given string. Useful for debugging and user notifications.
 
 - **Example Usage:**
-  \```python
-  app = PyShiftCore.App()
+  ```python
+  from PyShiftCore import *
+
   app.beginUndoGroup("My Undo Group")
   # Perform some operations here
   app.endUndoGroup()
   app.reportInfo("Operations Completed")
-  \```
+  ```
 
 ### Class: `Project`
 
@@ -39,12 +40,15 @@ Represents a project within the application, providing methods to interact with 
   - `addFootage(path: str)`: Adds new footage to the project from a specified file path.
 
 - **Example Usage:**
-  \```python
-  project = PyShiftCore.Project()
-  project.addFolder("My Folder")
-  project.addComp("My Composition", 1920, 1080, 24.0, 10, 1.0)
-  project.addFootage("C:\path\to\footage.mov")
-  \```
+  ```python
+  from PyShiftCore import *
+
+  proj = app.project  # get the project
+
+  proj.addFolder("My Folder")  # add a folder to the project bin
+  proj.addComp("My Composition", 1920, 1080, 24.0, 10, 1.0)  # add a composition to the project bin
+  proj.addFootage("C:\path\to\footage.mov")  # adds footage to the project bin
+  ```
 
 ### Class: `Item`
 
@@ -75,6 +79,26 @@ Represents a composition item, which is a collection of layers.
 
 - **Methods:**
   - `addLayer(name: str = "New Layer", path: str = NULL, index: int = -1)`: Adds a new layer to the composition with specified parameters.
+
+- **Example Usage:**
+  ```python
+  from PyShiftCore import *
+
+  comp = app.project.activeItem  # check for the activeItem
+
+  if isinstance(item, CompItem):  # if comp is actually a composition
+      comp.addLayer("name", "C:\\", "2)
+
+  layers = comp.layers  # get the list of layers
+
+  for layer in layers:  
+      app.reportInfo(layer.name)
+      layer.index = -1  # read-write. Change this to reorder the layers. 
+
+  else:
+      app.reportInfo("Select a Composition first!")
+
+  ```
 
 ### Class: `FootageItem` (Inherits from `Item`)
 
