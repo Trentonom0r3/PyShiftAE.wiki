@@ -1,4 +1,5 @@
 # Welcome to the PyShiftAE wiki!
+### **NOTE:** API is subject to change. Each update to the Main branch will contain an updated .aex plugin, as well as updated documentation.
 
 ## Table of Contents
 
