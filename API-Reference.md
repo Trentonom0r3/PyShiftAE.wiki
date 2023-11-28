@@ -159,7 +159,6 @@ A collection of layers within a given composition. Access items just like you wo
   - `append(layer: Item)` : Adds a created Item to the comp's layers.
   - `insert(layer: Item, index: int)` : Adds a created item to the comp's layers at the specified index.
   - `remove(layer: Layer)` : Removes a layer given a layer object.
-    -
     ```python
     from PyShiftCore import *
     
