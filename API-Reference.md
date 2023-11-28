@@ -101,14 +101,6 @@ Represents a layer within a composition, providing methods to access and modify 
   - `advanced_frame_blending`: (read-write) Enables or disables advanced frame blending. `True` to enable, `False` to disable.
   - `sublayers_render_separately`: (read-write) Controls whether sublayers render separately. `True` for separate rendering, `False` for combined.
   - `environment_layer`: (read-write) Determines if the layer is an environment layer. `True` to set as environment layer, `False` otherwise.
-  - `time` : (read-only) The current time of the layer in the layer's time coordinate system.
-  - `compTime` : (read-only) The current time of the layer in the composition's time coordinate system.
-  - `inPoint` : (read-only) The in-point of the layer in the layer's time coordinate system.
-  - `compInPoint` : (read-only) The in-point of the layer in the composition's time coordinate system.
-  - `duration` : (read-only) The duration of the layer.
-  - `compDuration` : (read-only) The duration of the layer in the composition's time coordinate system.
-  - `quality` : (read/write) The quality setting of the layer. Options of "wireframe", "draft", or "best". 
-  - `offset` : (read/write) The time offset of the layer.
 
 - **Methods:**
   - `delete()` : Deletes the layer from the composition.
