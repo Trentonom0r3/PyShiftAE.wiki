@@ -78,7 +78,7 @@ Represents a composition item, which is a collection of layers.
   - `layers` **->** `LayerCollection`: (read-only) A `LayerCollection` object containing the layers of the composition.
   - `layer`**->** `LayerCollection`: (read-only) A `LayerCollection` object containing the layers of the composition.
     - **Usage Notes:** It is necessary to assign `layer` or `layers` to a new variable before using it. 
-      - 
+      
       ```python
       # THIS IS GOOD.
         from PyShiftCore import *
@@ -114,7 +114,7 @@ Represents a folder item in a project, allowing organization of various items.
 - **Attributes:**
   - `children`**->** `ItemCollection`: (read-only) The child items of the folder. Returns and ItemCollection Object.
     - **Usage Notes:** It is necessary to assign `children` to a new variable before using it.
-      - 
+       
       ```python
       # THIS IS GOOD.
         from PyShiftCore import *
@@ -155,8 +155,8 @@ A collection of layers within a given composition. Access items just like you wo
   - `remove(layer: Layer)` **->** `NONE` : Removes a layer given a layer object.
   - `pop(index: int)` **->** `NONE`: Removes a layer based on index. If no index is provided, removes the last layer.
 
-- **Usage Notes:**
-  - It is necessary to assign the collection to a new variable.
+    - **Usage Notes:**
+      - It is necessary to assign the collection to a new variable.
 ### Class: `ProjectCollection`
 
 Represents a collection of projects.
@@ -164,8 +164,8 @@ Represents a collection of projects.
 - **Methods:**
   - `append(item: Item)` **->** List[Item]: Adds an item to the ProjectCollection. Returns the ProjectCollection as a list
   - `remove(item: Item)` **->** List[Item]: Removes an item from the ProjectCollection. Returns the ProjectCollection as a list.
-- **Usage Notes:**
-  - It is necessary to assign the collection to a new variable.
+    - **Usage Notes:**
+      - It is necessary to assign the collection to a new variable.
 ### Class: `ItemCollection`
 
 Represents a collection of items.
@@ -174,8 +174,8 @@ Represents a collection of items.
   - `append(item: Item)` **->** List[Item]: Adds an item to the item collection. Returns the Item Collection as a list. 
   - `remove(item: Item)` **->** List[Item]: Removes an item from the item collection. Returns the Item Collection as a list.
 
-- **Usage Notes:**
-  - It is necessary to assign the collection to a new variable.
+    - **Usage Notes:**
+      - It is necessary to assign the collection to a new variable.
 
 # **Layer Classes!**
 
