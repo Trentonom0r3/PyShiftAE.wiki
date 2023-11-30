@@ -131,7 +131,7 @@ Represents a folder item in a project, allowing organization of various items.
         for item in project.items: # ERROR THROWN HERE
           if isinstance(item, FolderItem):
             for child in item.children:
-              # ERR WAS ALREADY THROUGH HALFWAY THROUGH. DOESNT REACH THIS POINT
+              # ERR WAS ALREADY THROWN HALFWAY THROUGH. DOESNT REACH THIS POINT
           
       ```
 
