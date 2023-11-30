@@ -6,7 +6,7 @@
 
 # **Core Access Classes**
 
-### Class: `app`
+### Class: `app` **Accessed Via** `app`
 
 The `app` class represents the main application interface, providing access to projects and global application functions.
 
@@ -28,7 +28,7 @@ The `app` class represents the main application interface, providing access to p
   app.reportInfo("Operations Completed")
   ```
 
-### Class: `project`
+### Class: `project` **Accessed Via** `project`
 
 Represents a project within the application, providing methods to interact with various project elements like compositions, footage, and folders.
 
