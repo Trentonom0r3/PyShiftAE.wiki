@@ -41,7 +41,7 @@ The `App` class represents the main application interface, providing access to p
   app.reportInfo("Operations Completed")
   ```
 
-### Class: `project`
+### Class: `Project`
 
 Represents a project within the application, providing methods to interact with various project elements like compositions, footage, and folders.
 
