@@ -96,14 +96,12 @@ Represents a composition item, which is a collection of layers.
       
       
       ```python
-      # THIS IS GOOD.
         from PyShiftCore import *
         comp = app.project.activeItem
         if isinstance(comp, CompItem):
           layers = comp.layers
           for layer in layers:
 
-      # THIS IS BAD, WILL CAUSE ERROR
         from PyShiftCore import *
         comp = app.project.activeItem
         if isinstance(comp, CompItem):
@@ -126,6 +124,9 @@ Represents a footage item in a project. Footage items are used as sources for la
 - **Attributes:**
   - `path` : (read-only) The path to the FootageItem. 
 
+- **Methods:** 
+  - `replace(name:str, path:str)` **->** `FootageItem`: Replaces the Footage in a `FootageItem`.
+  
 ### Class: `FolderItem` (Inherits from `Item`)
 
 Represents a folder item in a project, allowing organization of various items.
