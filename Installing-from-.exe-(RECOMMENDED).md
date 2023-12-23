@@ -25,7 +25,7 @@ Everything else is handled during install.
 
 
 You're ready to go! 
-- Check out the (API Docs)[https://github.com/Trentonom0r3/PyShiftAE/wiki/API-Reference] to get started writing scripts.
+- Check out the [API Docs](https://github.com/Trentonom0r3/PyShiftAE/wiki/API-Reference) to get started writing scripts.
 - You can use any python libraries within `PyShiftAE`.
 
 
