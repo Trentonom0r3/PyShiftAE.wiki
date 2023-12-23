@@ -7,3 +7,4 @@
   - [[API Reference]](https://github.com/Trentonom0r3/PyShiftAE/wiki/API-Reference)
   - [[CSXS Events]](https://github.com/Trentonom0r3/PyShiftAE/wiki/CSXS-Utils)
   - [[Demos]](https://github.com/Trentonom0r3/PyShiftAE/wiki/Demos)
+  - [[Installation]](https://github.com/Trentonom0r3/PyShiftAE/wiki/Installing-from-.exe-(RECOMMENDED))
